@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+target/
+
+# IDE
+.idea/
+.vscode/
+
+# Reports (keep local only)
+Report_WangJincheng.md
+TEAM_TASKS.md
+报告模板.md
+智能实验室预约与设备管理系统 - 详细设计报告.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Vite
+*.local
+
+# Maven
+!.mvn/wrapper/maven-wrapper.jar
